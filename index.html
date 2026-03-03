@@ -1,0 +1,27 @@
+<!-- Tambahkan di dalam container -->
+<div id="payment-methods-container"></div>
+
+<!-- Form pembayaran -->
+<div class="payment-form">
+    <h3>Detail Pembayaran</h3>
+    <form id="payment-form">
+        <div class="form-group">
+            <label for="customer-name">Nama Anda:</label>
+            <input type="text" id="customer-name" placeholder="Masukkan nama" required>
+        </div>
+        <div class="form-group">
+            <label for="amount">Jumlah (Rp):</label>
+            <input type="number" id="amount" placeholder="Masukkan jumlah" min="1000" required>
+        </div>
+        <button type="submit" class="submit-btn">Bayar Sekarang</button>
+    </form>
+</div>
+
+<!-- Container untuk notifikasi -->
+<div id="notification" class="notification hidden"></div>
+
+<!-- Container untuk transaksi terbaru -->
+<div id="recent-transaction"></div>
+
+<!-- Loading overlay -->
+<div id="loading" class="loading-overlay hidden"></div>
